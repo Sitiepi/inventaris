@@ -1,14 +1,136 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Inventaris Barang</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  
-</body>
 
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo">
+      <h2>InventarisKu</h2>
+      <p>Sistem Inventaris Barang</p>
+    </div>
+
+    <ul class="menu">
+      <li class="active">Dashboard</li>
+      <li>Data Barang</li>
+      <li>Peminjaman</li>
+      <li>Pengembalian</li>
+      <li>Laporan</li>
+      <li>Pengguna</li>
+    </ul>
+
+    <button class="logout">Logout</button>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div>
+        <h1>Dashboard</h1>
+        <p>Selamat datang di aplikasi inventaris barang</p>
+      </div>
+
+      <div class="profile">
+        <img src="https://i.pravatar.cc/100" alt="profile">
+      </div>
+    </header>
+
+    <!-- CARD -->
+    <section class="cards">
+
+      <div class="card">
+        <h3>Total Barang</h3>
+        <h2>1.245</h2>
+      </div>
+
+      <div class="card">
+        <h3>Barang Dipinjam</h3>
+        <h2>120</h2>
+      </div>
+
+      <div class="card">
+        <h3>Barang Rusak</h3>
+        <h2>14</h2>
+      </div>
+
+      <div class="card">
+        <h3>Pengguna</h3>
+        <h2>52</h2>
+      </div>
+
+    </section>
+
+    <!-- TABLE -->
+    <section class="table-box">
+
+      <div class="table-header">
+        <h2>Data Barang Terbaru</h2>
+        <button>+ Tambah Barang</button>
+      </div>
+<table>
+  <thead>
+  <tr>
+    <th>Kode</th>
+    <th>Nama Barang</th>
+    <th>Kategori</th>
+    <th>Stok</th>
+    <th>Status</th>
+    <th>Aksi</th>
+  </tr>
+</thead>
+
+<tbody>
+
+  <tr>
+    <td>BRG001</td>
+    <td>Laptop Lenovo</td>
+    <td>Elektronik</td>
+    <td>10</td>
+    <td><span class="status tersedia">Tersedia</span></td>
+    <td>
+      <button class="edit">Edit</button>
+      <button class="hapus">Hapus</button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>BRG002</td>
+    <td>Printer Epson</td>
+    <td>Elektronik</td>
+    <td>4</td>
+    <td><span class="status dipinjam">Dipinjam</span></td>
+    <td>
+      <button class="edit">Edit</button>
+      <button class="hapus">Hapus</button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>BRG003</td>
+    <td>Meja Kayu</td>
+    <td>Furniture</td>
+    <td>8</td>
+    <td><span class="status tersedia">Tersedia</span></td>
+    <td>
+      <button class="edit">Edit</button>
+      <button class="hapus">Hapus</button>
+    </td>
+  </tr>
+
+</tbody>
+      </table>
+
+    </section>
+
+  </main>
+
+</body>
 </html>
