@@ -20,12 +20,12 @@
 
         <div class="input-group">
           <label>Username</label>
-          <input type="text" placeholder="Masukan username">
+          <input type="text" placeholder="Masukan username" id="username"> 
         </div>
 
         <div class="input-group">
           <label>Password</label>
-          <input type="password" placeholder="Masukkan password">
+          <input type="password" placeholder="Masukkan password" id="password">
         </div>
       
         <button type="submit" class="login-btn">
@@ -33,10 +33,27 @@
         </button>
 
       </form>
-
+      
+      <div id="status"></div>
+      
     </div>
 
   </div>
+      <script type="module">
+    import { login } from './main.js'
+    
+    const form = document.querySelector('form')
+    const statusDiv = document.getElementById('status')
+    
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault()
+      
+      const username = document.getElementById('username').value
+      const password = document.getElementById('password').value
+      
+      await login(username,password)
+    })
+  </script>
 
 </body>
 </html>

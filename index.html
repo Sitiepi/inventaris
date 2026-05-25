@@ -6,6 +6,7 @@
   <title>Inventaris Barang</title>
 
   <link rel="stylesheet" href="style.css">
+    <script src="auth.js"></script>
 </head>
 <body>
 
@@ -132,5 +133,16 @@
 
   </main>
 
+  
+     <script type="module">
+      import { logout} from './main.js'
+
+      const logoutLink = document.getElementById('logout')
+      logoutLink.addEventListener('click', (e) => {
+        e.preventDefault()
+        logout()
+      })
+      
+    </script>
 </body>
 </html>
